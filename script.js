@@ -8,7 +8,7 @@ const cost = document.querySelector('.cost')
 
 const checkForm = () => {
 	if (price.value == '' || people.value == '' || tip.value == 0) {
-		error.textContent = 'Uzupełnij wszystkie pola!'
+		error.textContent = 'Please complete all fields.'
 		costInfo.style.display = 'none'
 	} else {
 		error.textContent = ''
